@@ -1,6 +1,6 @@
 /*********************************************************************
  *
- * $Id: yocto_api.cs version 2.1.16695 (build 76695) $
+ * $Id: yocto_api.cs version 2.1.17561 (build 77561) $
  *
  * High-level programming interface, common to all modules
  *
@@ -4673,7 +4673,7 @@ public class YAPI
     public const string YOCTO_API_VERSION_STR = "2.1";
     public const int YOCTO_API_VERSION_BCD = 0x0200;
 
-    public const string YOCTO_API_BUILD_NO = "76695";
+    public const string YOCTO_API_BUILD_NO = "77561";
     public const int YOCTO_DEFAULT_PORT = 4444;
     public const int YOCTO_VENDORID = 0x24e0;
     public const int YOCTO_DEVID_FACTORYBOOT = 1;
@@ -6962,7 +6962,7 @@ public class YAPI
             }
             throw;
         }
-        return  "2.1.16695 (" + version + ")";
+        return  "2.1.17561 (" + version + ")";
     }
 
     /**
@@ -7942,7 +7942,7 @@ public class YAPI
      *   This delay impacts only the YoctoHubs and VirtualHub
      *   which are accessible through the network. By default, this delay is of 20000 milliseconds,
      *   but depending on your network you may want to change this delay,
-     *   gor example if your network infrastructure is based on a GSM connection.
+     *   for example if your network infrastructure is based on a GSM connection.
      * </para>
      * <para>
      * </para>
@@ -8368,7 +8368,7 @@ public class YAPIContext
      *   This delay impacts only the YoctoHubs and VirtualHub
      *   which are accessible through the network. By default, this delay is of 20000 milliseconds,
      *   but depending on your network you may want to change this delay,
-     *   gor example if your network infrastructure is based on a GSM connection.
+     *   for example if your network infrastructure is based on a GSM connection.
      * </para>
      * <para>
      * </para>

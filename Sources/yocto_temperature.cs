@@ -1,6 +1,6 @@
 /*********************************************************************
  *
- *  $Id: yocto_temperature.cs version 2.1.16695 (build 76695) $
+ *  $Id: yocto_temperature.cs version 2.1.17561 (build 77561) $
  *
  *  Implements yFindTemperature(), the high-level API for Temperature functions
  *
@@ -97,6 +97,7 @@ public class YTemperature : YSensor
     public const int SENSORTYPE_IR = 15;
     public const int SENSORTYPE_RES_PT1000 = 16;
     public const int SENSORTYPE_CHANNEL_OFF = 17;
+    public const int SENSORTYPE_TYPE_C = 18;
     public const int SENSORTYPE_INVALID = -1;
     public const double SIGNALVALUE_INVALID = YAPI.INVALID_DOUBLE;
     public const string SIGNALUNIT_INVALID = YAPI.INVALID_STRING;
@@ -196,8 +197,8 @@ public class YTemperature : YSensor
      *   <c>YTemperature.SENSORTYPE_PT100_2WIRES</c>, <c>YTemperature.SENSORTYPE_RES_OHM</c>,
      *   <c>YTemperature.SENSORTYPE_RES_NTC</c>, <c>YTemperature.SENSORTYPE_RES_LINEAR</c>,
      *   <c>YTemperature.SENSORTYPE_RES_INTERNAL</c>, <c>YTemperature.SENSORTYPE_IR</c>,
-     *   <c>YTemperature.SENSORTYPE_RES_PT1000</c> and <c>YTemperature.SENSORTYPE_CHANNEL_OFF</c>
-     *   corresponding to the temperature sensor type
+     *   <c>YTemperature.SENSORTYPE_RES_PT1000</c>, <c>YTemperature.SENSORTYPE_CHANNEL_OFF</c> and
+     *   <c>YTemperature.SENSORTYPE_TYPE_C</c> corresponding to the temperature sensor type
      * </returns>
      * <para>
      *   On failure, throws an exception or returns <c>YTemperature.SENSORTYPE_INVALID</c>.
@@ -239,8 +240,8 @@ public class YTemperature : YSensor
      *   <c>YTemperature.SENSORTYPE_PT100_2WIRES</c>, <c>YTemperature.SENSORTYPE_RES_OHM</c>,
      *   <c>YTemperature.SENSORTYPE_RES_NTC</c>, <c>YTemperature.SENSORTYPE_RES_LINEAR</c>,
      *   <c>YTemperature.SENSORTYPE_RES_INTERNAL</c>, <c>YTemperature.SENSORTYPE_IR</c>,
-     *   <c>YTemperature.SENSORTYPE_RES_PT1000</c> and <c>YTemperature.SENSORTYPE_CHANNEL_OFF</c>
-     *   corresponding to the temperature sensor type
+     *   <c>YTemperature.SENSORTYPE_RES_PT1000</c>, <c>YTemperature.SENSORTYPE_CHANNEL_OFF</c> and
+     *   <c>YTemperature.SENSORTYPE_TYPE_C</c> corresponding to the temperature sensor type
      * </param>
      * <para>
      * </para>

@@ -1,6 +1,6 @@
 /*********************************************************************
  *
- * $Id: yocto_wireless.cs version 2.1.16695 (build 76695) $
+ * $Id: yocto_wireless.cs version 2.1.17561 (build 77561) $
  *
  * Implements yFindWireless(), the high-level API for Wireless functions
  *
@@ -626,7 +626,27 @@ public class YWireless : YFunction
      */
     public virtual int joinNetwork(string ssid, string securityKey)
     {
-        return this.set_wlanConfig("INFRA:"+ssid+"\\"+securityKey);
+        int klen;
+        string typ;
+        string tmp;
+        klen = (securityKey).Length;
+        if (klen >= 44 && klen <=60) {
+            //obfuscated key
+            return this.set_wlanConfig("INFRA:"+ssid+"\\"+securityKey);
+        } else {
+            typ = "WPA:";
+            if (klen > 4) {
+                tmp = (securityKey).Substring(0, 4);
+                if (tmp == "WPA:") {
+                    securityKey = (securityKey).Substring(4, klen);
+                }
+                if (tmp == "WEP:") {
+                    securityKey = (securityKey).Substring(4, klen);
+                    typ = "WEP:";
+                }
+            }
+            return this.set_wlanConfig("INFRA:"+ssid+"\\"+typ+""+securityKey);
+        }
     }
 
 
